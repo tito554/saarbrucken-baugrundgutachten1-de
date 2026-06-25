@@ -1,0 +1,51 @@
+# Geotechnik — Saarbrucken
+
+> Geotechnical engineering services in Saarbrucken, Deutschland.
+
+## Services
+- [Anker](https://saarbrucken.baugrundgutachten1.de/anker/)
+- [Atterberg Grenzen](https://saarbrucken.baugrundgutachten1.de/atterberg-grenzen/)
+- [Aushub](https://saarbrucken.baugrundgutachten1.de/aushub/)
+- [Aushub Monitoring](https://saarbrucken.baugrundgutachten1.de/aushub-monitoring/)
+- [Bodenplatten](https://saarbrucken.baugrundgutachten1.de/bodenplatten/)
+- [Bodenverbesserung](https://saarbrucken.baugrundgutachten1.de/bodenverbesserung/)
+- [Boschungsstabilitat](https://saarbrucken.baugrundgutachten1.de/boschungsstabilitat/)
+- [Cbr Strasse](https://saarbrucken.baugrundgutachten1.de/cbr-strasse/)
+- [Cpt Versuch](https://saarbrucken.baugrundgutachten1.de/cpt-versuch/)
+- [Erdbebenisolierung](https://saarbrucken.baugrundgutachten1.de/erdbebenisolierung/)
+- [Flexibler Belag](https://saarbrucken.baugrundgutachten1.de/flexibler-belag/)
+- [Fundamente](https://saarbrucken.baugrundgutachten1.de/fundamente/)
+- [Grundungen](https://saarbrucken.baugrundgutachten1.de/grundungen/)
+- [Hange](https://saarbrucken.baugrundgutachten1.de/hange/)
+- [In Situ Durchlassigkeit](https://saarbrucken.baugrundgutachten1.de/in-situ-durchlassigkeit/)
+- [Injektionen](https://saarbrucken.baugrundgutachten1.de/injektionen/)
+- [Korngrossenanalyse](https://saarbrucken.baugrundgutachten1.de/korngrossenanalyse/)
+- [Labor](https://saarbrucken.baugrundgutachten1.de/labor/)
+- [Labor In Situ](https://saarbrucken.baugrundgutachten1.de/labor-in-situ/)
+- [Masw](https://saarbrucken.baugrundgutachten1.de/masw/)
+- [Pfahle](https://saarbrucken.baugrundgutachten1.de/pfahle/)
+- [Proctor Versuche](https://saarbrucken.baugrundgutachten1.de/proctor-versuche/)
+- [Ruttelverdichtung](https://saarbrucken.baugrundgutachten1.de/ruttelverdichtung/)
+- [Sandkegel Dichte](https://saarbrucken.baugrundgutachten1.de/sandkegel-dichte/)
+- [Schottersaulen](https://saarbrucken.baugrundgutachten1.de/schottersaulen/)
+- [Schurfgruben](https://saarbrucken.baugrundgutachten1.de/schurfgruben/)
+- [Seismik](https://saarbrucken.baugrundgutachten1.de/seismik/)
+- [Seismische Mikrozonierung](https://saarbrucken.baugrundgutachten1.de/seismische-mikrozonierung/)
+- [Seismische Refraktion](https://saarbrucken.baugrundgutachten1.de/seismische-refraktion/)
+- [Spt Bohrung](https://saarbrucken.baugrundgutachten1.de/spt-bohrung/)
+- [Starrer Belag](https://saarbrucken.baugrundgutachten1.de/starrer-belag/)
+- [Strassenbau](https://saarbrucken.baugrundgutachten1.de/strassenbau/)
+- [Stutzmauern](https://saarbrucken.baugrundgutachten1.de/stutzmauern/)
+- [Tiefe Aushube](https://saarbrucken.baugrundgutachten1.de/tiefe-aushube/)
+- [Triaxialversuch](https://saarbrucken.baugrundgutachten1.de/triaxialversuch/)
+- [Untersuchung](https://saarbrucken.baugrundgutachten1.de/untersuchung/)
+- [Verflussigung](https://saarbrucken.baugrundgutachten1.de/verflussigung/)
+- [Weichbodentunnel](https://saarbrucken.baugrundgutachten1.de/weichbodentunnel/)
+- [Widerstand](https://saarbrucken.baugrundgutachten1.de/widerstand/)
+
+## Contact
+- Website: https://saarbrucken.baugrundgutachten1.de/
+
+## About
+This site provides geotechnical engineering services in Saarbrucken, Deutschland.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
